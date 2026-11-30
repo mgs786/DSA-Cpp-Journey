@@ -5,7 +5,7 @@ int main()
     string word;
     int left = 0;
     char temp; 
-    int right = word.length();
+    int right;
     cout<<"Enter the word "<<endl;
     cin>>word;
     right = word.length() - 1;
